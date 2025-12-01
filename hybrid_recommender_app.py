@@ -7,7 +7,7 @@ from mlxtend.preprocessing import TransactionEncoder
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import re
-
+import rich
 # --- Configuration ---
 st.set_page_config(
     page_title="Hybrid E-Commerce Recommender (Group 5)",
